@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>You Are the Cause</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+  <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #14161B; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <!-- order matters: settings and shared state first, the main sketch (p5 setup/draw) last -->
+  <script src="config.js"></script>
+  <script src="state.js"></script>
+  <script src="people.js"></script>
+  <script src="traffic.js"></script>
+  <script src="render.js"></script>
+  <script src="bubbles.js"></script>
+  <script src="sound.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
